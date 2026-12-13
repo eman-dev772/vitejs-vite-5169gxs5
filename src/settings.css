@@ -1,0 +1,151 @@
+/* ==========================================
+   SETTINGS PAGE
+   ========================================== */
+
+.set-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.set-field.full {
+  grid-column: 1 / -1;
+}
+
+.set-field label {
+  display: block;
+  margin: 0 0 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.set-field input,
+.set-field textarea,
+.price-row input {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  background: #f1f6f4;
+  color: var(--text);
+}
+
+.set-field textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+.set-field input:focus,
+.set-field textarea:focus,
+.price-row input:focus {
+  border-color: #12b886;
+  background: #fbfdfc;
+  outline: none;
+}
+
+.set-hint {
+  margin-top: 4px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.logo-box {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+#logoPreview {
+  display: grid;
+  place-items: center;
+  width: 200px;
+  height: 80px;
+  border: 1px dashed var(--line);
+  border-radius: 12px;
+  background: #f1f6f4;
+  color: var(--muted);
+  overflow: hidden;
+}
+
+#logoPreview img {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+.logo-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.price-group-title {
+  margin: 18px 0 2px;
+  font-weight: 800;
+  color: var(--navy);
+}
+
+.price-group-title + .set-hint {
+  margin: 0 0 10px;
+}
+
+.price-row {
+  display: grid;
+  grid-template-columns: 1fr 150px auto;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.add-price-row {
+  margin-top: 4px;
+}
+
+.backup-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+label.action-btn {
+  display: inline-block;
+}
+
+.settings-actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.save-settings {
+  padding: 12px 26px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--mint);
+  color: var(--teal-900);
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 8px 22px rgba(191, 245, 220, 0.2);
+  transition: background 0.15s, transform 0.15s;
+}
+
+.save-settings:hover {
+  background: #d4fae8;
+  transform: translateY(-2px);
+}
+
+.save-settings:active {
+  transform: translateY(1px);
+}
+
+@media (max-width: 640px) {
+  .set-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .price-row {
+    grid-template-columns: 1fr 100px auto;
+  }
+}
